@@ -1,4 +1,3 @@
-# Padmavathi
 
 <h1 align="center">Hi 👋, I'm Padmavathi</h1>
 <h3 align="center">AI & ML Student | Developer | Tech Enthusiast</h3>
