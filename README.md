@@ -2,9 +2,11 @@
 <h1 align="center">Hi 👋, I'm Padmavathi</h1>
 <h3 align="center">AI & ML Enthusiast | Data Analyst | Problem Solver</h3>
 
+```html
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=500&lines=AI+%26+ML+Student;Tech+ Enthusiast;Open+Source+Learner;Future+Innovator+🚀" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=500&lines=AI+%26+ML+Student;Tech+Enthusiast;Open+Source+Learner;Future+Innovator+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
+```
 
 ---
 
@@ -19,10 +21,9 @@
 
 ## 🌐 Connect With Me
 
-<p align="left">
-<a href="https://www.linkedin.com/in/padmavathi-k-m-7337b332b/"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-<a href="padmavathikm.ai24@bmsce.ac.in"><img src="https://skillicons.dev/icons?i=gmail" /></a>
-</p>
+<a href="mailto:padmavathikm.ai24@bmsce.ac.in">
+  <img src="https://skillicons.dev/icons?i=gmail" />
+</a>
 
 ---
 
