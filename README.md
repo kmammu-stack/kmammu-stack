@@ -1,9 +1,9 @@
 
 <h1 align="center">Hi 👋, I'm Padmavathi</h1>
-<h3 align="center">AI & ML Enthusiast | Data Analyst | Problem Solver | Tech Enthusiast</h3>
+<h3 align="center">AI & ML Enthusiast | Data Analyst | Problem Solver</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=500&lines=AI+%26+ML+Student;Java+Developer;Open+Source+Learner;Future+Innovator+🚀" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=500&lines=AI+%26+ML+Student;Tech+ Enthusiast;Open+Source+Learner;Future+Innovator+🚀" />
 </p>
 
 ---
